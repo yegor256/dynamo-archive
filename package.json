@@ -21,6 +21,9 @@
     "faucet": "0.0.x",
     "tape": "~5.11.0"
   },
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "homepage": "https://github.com/yegor256/dynamo-archive",
   "keywords": [
     "AWS",
@@ -38,8 +41,5 @@
   "scripts": {
     "test": "node test/archive.test.js | faucet"
   },
-  "version": "0.0.0",
-  "engines": {
-    "node": ">=20.0.0"
-  }
+  "version": "0.0.0"
 }
