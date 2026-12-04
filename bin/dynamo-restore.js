@@ -37,7 +37,7 @@ dynamo.describeTable(
                 dynamo.putItem(
                     {
                         TableName: argv.table,
-                        Item: JSON.parse(line)
+                        Item: utils.parse(line)
                     },
                     function (err, data) {
                         if (err) {

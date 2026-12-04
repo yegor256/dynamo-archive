@@ -10,7 +10,7 @@ There are two simple Node.js scripts that archive and restore an entire
 table in JSON format.
 
 Install it first (I assume you have
-[Node.js](http://nodejs.org/) and
+[Node.js](http://nodejs.org/) 20 or newer and
 [Npm](https://npmjs.org/doc/install.html) installed already):
 
 ```bash

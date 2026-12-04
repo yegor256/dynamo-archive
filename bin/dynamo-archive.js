@@ -30,7 +30,7 @@ function search(params) {
                     throw 'dynamo returned NULL instead of data';
                 }
                 for (var idx = 0; idx < data.Items.length; idx++) {
-                    process.stdout.write(JSON.stringify(data.Items[idx]));
+                    process.stdout.write(utils.stringify(data.Items[idx]));
                     process.stdout.write("\n");
                 }
                 var expected = start + msecPerItem * (done + data.Items.length);
