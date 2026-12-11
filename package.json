@@ -8,7 +8,7 @@
     "url": "https://github.com/yegor256/dynamo-archive/issues"
   },
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "3.1184.x",
+    "@aws-sdk/client-dynamodb": "3.1189.x",
     "@smithy/node-http-handler": "^4.14.2",
     "dotenv": "18.0.x",
     "minimist": "1.2.x",
