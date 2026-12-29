@@ -19,7 +19,7 @@
   "devDependencies": {
     "dynalite": "4.0.x",
     "faucet": "0.0.x",
-    "tape": "~5.11.0"
+    "tape": "~5.12.0"
   },
   "engines": {
     "node": ">=20.0.0"
